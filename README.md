@@ -50,7 +50,7 @@ These figures describe the full catalogued dataset, not the public showcase.
 - Fine-grained human action recognition
 - Temporal and spatiotemporal action localization
 - Play and outcome recognition
-- Multi-actor interaction analysis and few-shot research (with separately defined evaluation protocols)
+- Multi-actor interaction analysis and few-shot research 
 
 ## Annotation Methodology
 
