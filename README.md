@@ -10,25 +10,19 @@ AmericanFootballDataset is a structured collection of American football video cl
 
 ## Video Showcase
 
-Four representative annotated clips have been selected, covering run plays, pass plays, defense, and special teams. These visualizations illustrate dataset annotations, not autonomous end-to-end model predictions.
+Explore four representative annotated football clips, covering run plays, pass plays, defense, and special teams. These visualizations illustrate dataset annotations, not autonomous end-to-end model predictions.
+
+Select **Watch video** to open the corresponding MP4 in GitHub's video viewer.
 
 | Run — Counter | Pass — Hitch |
 | :---: | :---: |
 | Blocking coordination and ball-carrier actions | Receiver routes and passing actions |
-| *Counter_1 · 17 seconds* | *Hitch_2 · 8 seconds* |
-
-<!-- Add the authorized Counter_1 video attachment URL and original source attribution here. -->
-<!-- Add the authorized Hitch_2 video attachment URL and original source attribution here. -->
+| [▶ Watch video](assets/Counter_1.mp4) | [▶ Watch video](assets/Hitch_2.mp4) |
 
 | Defense — Sack | Special Teams — Punt Block |
 | :---: | :---: |
 | Pass rush and quarterback interactions | Punt protection and block attempts |
-| *Sack_1 · 7 seconds* | *PuntBlock_1 · 10 seconds* |
-
-<!-- Add the authorized Sack_1 video attachment URL and original source attribution here. -->
-<!-- Add the authorized PuntBlock_1 video attachment URL and original source attribution here. -->
-
-Video playback will be added once the selected clips are cleared for public sharing.
+| [▶ Watch video](assets/Sack_1.mp4) | [▶ Watch video](assets/PuntBlock_1.mp4) |
 
 ## Dataset Overview
 
@@ -92,7 +86,7 @@ Actor IDs link action intervals to frame-level bounding boxes and trajectories. 
 
 Tracking may contain identity switches, missed detections, or fragmented trajectories. Dense action labels are partly rule-generated rather than independently annotated frame by frame. Class frequencies are uneven, and dataset-wide annotation accuracy, inter-annotator agreement, and full video/JSON pairing have not been established in the documentation.
 
-This repository is a research showcase, not a public release of the full dataset. Footage and annotation redistribution rights are separate; public video demonstrations will be limited to YouTube-derived examples with appropriate reuse permission. No dataset license is asserted here.
+This repository is a research showcase, not a public release of the full dataset. Footage and annotation redistribution rights are separate; public video demonstrations are intended to be limited to YouTube-derived examples with appropriate reuse permission. No dataset license is asserted here.
 
 ## Contact
 
