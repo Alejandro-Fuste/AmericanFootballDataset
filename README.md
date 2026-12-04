@@ -86,9 +86,9 @@ Actor IDs link action intervals to frame-level bounding boxes and trajectories. 
 
 ## Limitations & Dataset Access
 
-Tracking may contain identity switches, missed detections, or fragmented trajectories. Dense action labels are partly rule-generated rather than independently annotated frame by frame. Class frequencies are uneven, and dataset-wide annotation accuracy, inter-annotator agreement, and full video/JSON pairing have not been established in the documentation.
+Tracking may contain identity switches, missed detections, or fragmented trajectories. Dense action labels are rule-generated rather than independently annotated frame by frame. Class frequencies are uneven, and comprehensive evaluations of annotation accuracy and inter-annotator agreement remain areas for future work.
 
-This repository is a research showcase, not a public release of the full dataset. Footage and annotation redistribution rights are separate; public video demonstrations are intended to be limited to YouTube-derived examples with appropriate reuse permission. No dataset license is asserted here.
+This repository serves as a research showcase rather than a public release of the full dataset. Selected video demonstrations and corresponding annotation samples are provided to illustrate the dataset's structure, annotation methodology, and potential applications in computer vision and American football analytics.
 
 ## Contact
 
