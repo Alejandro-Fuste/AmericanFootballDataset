@@ -17,7 +17,7 @@ Select **Watch video** to open the corresponding MP4 in GitHub's video viewer.
 | Run — Counter | Pass — Hitch |
 | :---: | :---: |
 | Blocking coordination and ball-carrier actions | Receiver routes and passing actions |
-| [▶ Watch video](assets/Counter_1.mp4) | [▶ Watch video](assets/Hitch_2.mp4) |
+| [▶ Watch video]([assets/Counter_1.mp4](https://vimeo.com/1252793321?share=copy)) | [▶ Watch video](assets/Hitch_2.mp4) |
 
 | Defense — Sack | Special Teams — Punt Block |
 | :---: | :---: |
