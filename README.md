@@ -10,18 +10,25 @@ AmericanFootballDataset is a structured collection of American football video cl
 
 ## Video Showcase
 
-Four representative demonstrations are planned, covering offense, defense, and special teams. These visualizations illustrate dataset annotations, not autonomous end-to-end model predictions.
+Four representative annotated clips have been selected, covering run plays, pass plays, defense, and special teams. These visualizations illustrate dataset annotations, not autonomous end-to-end model predictions.
 
-| Run | Pass |
+| Run — Counter | Pass — Hitch |
 | :---: | :---: |
-| **Run play** | **Pass play** |
-| Blocking assignments and ball-carrier actions | Passing concepts and receiver actions |
-| Video pending | Video pending |
-| **Defense** | **Special teams** |
-| Defensive interactions and play outcomes | Specialized player roles and action sequences |
-| Video pending | Video pending |
+| Blocking coordination and ball-carrier actions | Receiver routes and passing actions |
+| *Counter_1 · 17 seconds* | *Hitch_2 · 8 seconds* |
 
-<!-- Replace each pending entry with a verified, authorized YouTube-derived annotated demo and its original source attribution. Do not publish paid-platform footage. -->
+<!-- Add the authorized Counter_1 video attachment URL and original source attribution here. -->
+<!-- Add the authorized Hitch_2 video attachment URL and original source attribution here. -->
+
+| Defense — Sack | Special Teams — Punt Block |
+| :---: | :---: |
+| Pass rush and quarterback interactions | Punt protection and block attempts |
+| *Sack_1 · 7 seconds* | *PuntBlock_1 · 10 seconds* |
+
+<!-- Add the authorized Sack_1 video attachment URL and original source attribution here. -->
+<!-- Add the authorized PuntBlock_1 video attachment URL and original source attribution here. -->
+
+Video playback will be added once the selected clips are cleared for public sharing.
 
 ## Dataset Overview
 
