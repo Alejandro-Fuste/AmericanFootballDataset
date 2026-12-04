@@ -12,18 +12,18 @@ AmericanFootballDataset is a structured collection of American football video cl
 
 Explore four representative annotated football clips, covering run plays, pass plays, defense, and special teams. These visualizations illustrate dataset annotations, not autonomous end-to-end model predictions.
 
-Animated previews play directly in the README. Select **Watch on Vimeo** or **Watch video** to view the full annotated demonstration.
+Animated GIF previews play directly in the README. The Counter preview also links to the full video on Vimeo.
 
 | Run — Counter | Pass — Hitch |
 | :---: | :---: |
+| [![Annotated Counter play](assets/Counter_1.gif)](https://vimeo.com/1252793321) | ![Annotated Hitch play](assets/Hitch_2.gif) |
 | Blocking coordination and ball-carrier actions | Receiver routes and passing actions |
-| [![Annotated Counter play](assets/Counter_1.gif)](https://vimeo.com/1252793321) | |
-| [▶ Watch on Vimeo](https://vimeo.com/1252793321) | [▶ Watch video](assets/Hitch_2.mp4) |
+| [▶ Watch on Vimeo](https://vimeo.com/1252793321) | |
 
 | Defense — Sack | Special Teams — Punt Block |
 | :---: | :---: |
+| ![Annotated Sack play](assets/Sack_1.gif) | ![Annotated Punt Block play](assets/PuntBlock_1.gif) |
 | Pass rush and quarterback interactions | Punt protection and block attempts |
-| [▶ Watch video](assets/Sack_1.mp4) | [▶ Watch video](assets/PuntBlock_1.mp4) |
 
 ## Dataset Overview
 
